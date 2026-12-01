@@ -1,5 +1,13 @@
 # Nhật ký cập nhật
 
+## 2026-12-01 (rà soát hằng tháng)
+- Thêm Luật Phát triển đô thị 18/2026/QH16 (thông qua 24/8/2026, hiệu lực 01/10/2026): cơ chế đặc thù cho TP.HCM, định nghĩa và cơ chế riêng cho TOD. Thêm mục LAW.ptdt và bước riêng "Phát triển đô thị theo định hướng giao thông công cộng (TOD)" sau bước 2 của loại Quy hoạch, khu đô thị. Nguồn: https://english.luatvietnam.vn/law-on-urban-development-dated-august-24-2026-of-the-national-assembly-no-18-2026-qh16-446150-doc1.html ; https://congly.vn/luat-phat-trien-do-thi-co-hieu-luc-tp-hcm-mo-duong-bang-tang-toc-541482.html
+- Luật sửa đổi Luật Quản lý, sử dụng vũ khí... và Luật PCCC và CNCH: Quốc hội thông qua 20/11/2026, hiệu lực 01/03/2027, chưa công bố số hiệu; bỏ thủ tục kiểm tra công tác nghiệm thu PCCC, chủ đầu tư tự nghiệm thu. Đổi LAW.pccc sang "chg", cập nhật bước 8 và khung bộ văn bản PCCC. Nguồn: https://nhandan.vn/bo-thu-tuc-kiem-tra-cong-tac-nghiem-thu-ve-phong-chay-chua-chay-post1004292.html ; https://daibieunhandan.vn/quoc-hoi-thong-qua-4-luat-ve-an-ninh-phong-chay-chua-chay-cuu-nan-cuu-ho-dinh-danh-va-xac-thuc-dien-tu-10444344.html
+- Luật sửa đổi, bổ sung một số điều của Luật Đầu tư: cổng văn bản Chính phủ ghi Luật 24/2026/QH16, hiệu lực 01/03/2027; báo chí ghi thông qua 20/11/2026, hiệu lực 31/3/2027. Chưa khớp, đánh dấu LAW.dt "chg" kèm ghi chú. Nguồn: https://vanban.chinhphu.vn/?pageid=27160&docid=219356&classid=1&orggroupid=1 ; https://www.vietnamplus.vn/tao-co-che-phan-ung-nhanh-va-linh-hoat-trong-thu-hut-dau-tu-post1149666.vnp
+- Luật Nhà ở, KDBĐS, Đất đai, sửa Luật BVMT, Luật Du lịch (thông qua 21/11/2026): vẫn chưa công bố số hiệu, giữ nguyên.
+- QCVN 06: văn bản hợp nhất 92/2026/VBHN-TT-BXD (28/9/2026) chỉ gồm QCVN 06:2022/BXD và Sửa đổi 1:2023; chưa có sửa đổi mới ban hành.
+- Cập nhật đoạn tóm tắt ở mục Văn bản.
+
 ## 2026-11-24 (rà soát hằng tháng, sau bế mạc Kỳ họp thứ 2 Quốc hội khóa XVI ngày 21/11/2026)
 Các luật dưới đây đã được Quốc hội thông qua nhưng chưa công bố số hiệu; giữ tình trạng "Đang sửa đổi" và ghi chú, chưa thay nội dung đang hiệu lực.
 - Luật Nhà ở (sửa đổi): hiệu lực 01/07/2027; tỷ lệ đất ở dành cho nhà ở cho thuê, nhà ở xã hội do Chính phủ quy định. Cập nhật LAW.no, bước NOXH của Chung cư. Nguồn: https://luatvietnam.vn/tin-van-ban-moi/da-thong-qua-luat-nha-o-sua-doi-hieu-luc-tu-01-7-2027-186-116028-article.html
