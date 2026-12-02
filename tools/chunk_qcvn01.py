@@ -16,7 +16,14 @@ top=re.compile(r'^\s*([1-6]) ([A-ZĐ][A-ZĐÀ-Ỹ ,]+)$')
 sec=''
 def push():
     if cur and cur['t'].strip(): chunks.append(cur)
+term=re.compile(r'^\s*(1\.4\.\d{1,2})\s*$')
+pend=None
 for l in lines:
+    tm=term.match(l)
+    if tm:
+        push(); cur={'id':tm.group(1),'h':'','t':l.strip()+' '}; pend=True; continue
+    if pend and l.strip():
+        cur['h']='Giải thích từ ngữ: '+l.strip(); cur['t']+=l.strip()+'\n'; pend=None; continue
     m=hd.match(l); t=top.match(l)
     if t: sec=t.group(1)+' '+t.group(2).strip()
     if m and sec and m.group(1).split('.')[0]==sec.split(' ')[0]:
@@ -32,7 +39,7 @@ push()
 # merge tiny, split huge
 res=[]
 for c in chunks:
-    if res and len(c['t'])<250 and res[-1]['id'].split('.')[:2]==c['id'].split('.')[:2] and len(res[-1]['t'])<3000:
+    if res and not c['id'].startswith('1.4.') and len(c['t'])<250 and res[-1]['id'].split('.')[:2]==c['id'].split('.')[:2] and len(res[-1]['t'])<3000:
         res[-1]['t']+=c['t']; continue
     while len(c['t'])>4500:
         cut=c['t'].rfind('\n',0,4000); res.append({'id':c['id'],'h':c['h'],'t':c['t'][:cut]}); c={'id':c['id'],'h':c['h'],'t':c['t'][cut:]}

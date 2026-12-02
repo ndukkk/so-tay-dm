@@ -3,6 +3,7 @@
 ## 2026-12-02
 - Nạp toàn văn QCVN 01:2026/BXD (ban hành kèm Thông tư 46/2026/TT-BXD, thay QCVN 01:2021/BXD) vào khung Hỏi Claude của bản chính: văn bản cắt thành 152 đoạn theo mục (hằng số QC01, đặt trong khối "ask Claude" nên không vào bản công khai). Mỗi câu hỏi tự chọn các đoạn liên quan (tối đa khoảng 26.000 ký tự) kèm mục lục; Claude dẫn số mục, số bảng và nhắc mốc hiệu lực 01/01/2027, quy định chuyển tiếp mục 5.4. Nguồn: bản PDF Duke cung cấp. Script cắt đoạn: tools/chunk_qcvn01.py.
 - Thêm câu hỏi gợi ý về mật độ xây dựng theo QCVN 01:2026.
+- Sửa: câu hỏi dùng thuật ngữ tiếng Anh hoặc viết tắt (GFA, FAR, BCR, setback…) không tìm ra đoạn nào. Thêm bảng quy đổi thuật ngữ; tách phần giải thích từ ngữ 1.4 thành từng thuật ngữ (1.4.1–1.4.33); khi từ khóa khớp yếu, Claude tự chọn đoạn cần đọc từ danh sách mục; câu hỏi nối tiếp lấy thêm ngữ cảnh câu trước; cuối câu trả lời ghi các mục QCVN 01 đã đọc.
 
 ## 2026-12-01 (rà soát hằng tháng)
 - Thêm Luật Phát triển đô thị 18/2026/QH16 (thông qua 24/8/2026, hiệu lực 01/10/2026): cơ chế đặc thù cho TP.HCM, định nghĩa và cơ chế riêng cho TOD. Thêm mục LAW.ptdt và bước riêng "Phát triển đô thị theo định hướng giao thông công cộng (TOD)" sau bước 2 của loại Quy hoạch, khu đô thị. Nguồn: https://english.luatvietnam.vn/law-on-urban-development-dated-august-24-2026-of-the-national-assembly-no-18-2026-qh16-446150-doc1.html ; https://congly.vn/luat-phat-trien-do-thi-co-hieu-luc-tp-hcm-mo-duong-bang-tang-toc-541482.html
